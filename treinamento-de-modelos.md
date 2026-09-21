@@ -1,0 +1,1 @@
+Qualquer empresa pode usar os links do positórios para treinar seus modelos de a é totalmente gratuito e livre para uso
