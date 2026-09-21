@@ -7,4 +7,7 @@ Ele mostra o uso para o buscador offline
 
 Ele ensina como colocar um site dentro do buscador
 ## treinamento de modelos
-E como que funciona o treinamento de modelo usando os índices opositório [saiba mais](https://github.com/Lucasok3555/lucassearchrss/wiki/treinamento-de-modelos)
+E como que funciona ou treinamento de modelo usando os índices de posicionamento [saiba mais] (https://github.com/Lucasok3555/lucassearchrss/wiki/treinamento-de-modelos)
+## como os arquivos são salvos
+A gente usa os arquivos são salvos no formato **.xml** e todos os arquivos dopositórios pode facilmente ser baixados nesse formato fica todos os links salvos
+Ele serve para mim para os clientes consultarem os links desse site dentro do diretório
