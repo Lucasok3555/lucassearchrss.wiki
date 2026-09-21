@@ -7,4 +7,4 @@ Ele mostra o uso para o buscador offline
 
 Ele ensina como colocar um site dentro do buscador
 ## treinamento de modelos
-E como que funciona o treinamento de modelo usando os índices opositório
+E como que funciona o treinamento de modelo usando os índices opositório [saiba mais](https://github.com/Lucasok3555/lucassearchrss/wiki/treinamento-de-modelos)
