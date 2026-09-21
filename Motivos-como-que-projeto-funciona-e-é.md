@@ -1,5 +1,6 @@
-O projeto é gratuito e de código aberto para todos o programa os links todos os estados na **licença** [Apache](https://github.com/Lucasok3555/lucassearchrss?tab=Apache-2.0-1-ov-file) para todo mundo ser aberto e de graça
+O projeto é gratuito e de código aberto para todos os programas os links para os estados na **licença** [Apache] (https://github.com/Lucasok3555/lucassearchrss?tab=Apache-2.0-1-ov-file) para todo mundo ser aberto e de graça
 O serviço é **grátis** para todos e para mim ligue para todos e ainda um serviço é um alternativo a Apl do Bing e do Google envio assim uma forma gratuita é acessível para todos vocês podem usar fontes para criar seu próprio ônibus
-Qualquer um pode colar o site dentro do buscador é só você pediu de fato
-A gente pega esse site a mais e ainda usa Bots automáticos
-E até mesmo uma maneira de oferecer um cliente para você usar no seu buscador de fato e usar o editar o código desse cliente para colar no seu site você pode tocar o baixar todas como fontes e colar localmente dentro do seu computador
+Qualquer um pode colar o site dentro do buscador é só seu pediu de fato
+Um site gente pega esse a mais e ainda eua Bots automáticos
+E até mesmo uma maneira de oferecer um cliente para você usar no seu buscador de fato e usar o editar o codigo desse cliente para colar no seu site você pode tocar o baixo todas como fontes e colar local dentro do seu computador
+Os buscadores como Google e Bing e facilmente pode tirar um site dos resultados de pesquisa então vamos criar uma alternativa para todo mundo onde as pessoas pode colocar seus próprios site nesse buscador fácil fácil e ninguém pode tirar facilmente seu site do resultado de pesquisa
